@@ -1,0 +1,15 @@
+<h2>Lista de Tarefas</h2>
+<ul>
+   @for (tarefa of tarefas; track tarefa.titulo) {
+      <li>
+         Tarefa: {{ tarefa.titulo }} - Status: {{ tarefa.finalizada ? 'Concluída' : 'Pendente' }}
+         <button (click)="remover(tarefas.indexOf(tarefa))">Remover</button>
+         <button (click)="marcarConcluida(tarefas.indexOf(tarefa))">Concluir</button>
+      </li>
+   }
+</ul>
+
+<h3>Número de Tarefas: {{ contador }}</h3>
+@if(contador === 0) {
+   <h2>Não tem tarefas</h2>
+}

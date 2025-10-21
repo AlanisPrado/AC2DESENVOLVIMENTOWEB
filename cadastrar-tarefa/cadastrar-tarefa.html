@@ -1,0 +1,11 @@
+<h2>Cadastrar Tarefa</h2>
+<form (ngSubmit)="adicionar()">
+   <label>Tarefa:</label>
+   <input [(ngModel)]="tarefa.titulo" name="titulo" required />
+   <br><br>
+   <button type="submit">Cadastrar</button>
+</form>
+
+@if (tarefa.titulo !== '') {
+   <p>Tarefa cadastrada: {{ tarefa.titulo }}</p>
+}
